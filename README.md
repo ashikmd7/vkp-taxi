@@ -1,1 +1,1 @@
-# VKP Taxi > Coming Soon
+# COMING SOON
