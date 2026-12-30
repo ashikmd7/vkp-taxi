@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#050507">
+  <meta name="color-scheme" content="dark">
+  <meta name="description" content="Coming soon.">
+  <meta property="og:title" content="COMING SOON">
+  <meta property="og:description" content="Coming soon.">
+  <meta property="og:type" content="website">
+  <title>COMING SOON</title>
+
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2307080d'/%3E%3Crect x='14' y='14' width='36' height='36' rx='7' transform='rotate(45 32 32)' fill='none' stroke='%23e2b96f' stroke-width='2.5'/%3E%3Cpath d='M22 25l10 17 10-17' fill='none' stroke='%23f2d291' stroke-width='3.2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@1,700&family=Manrope:wght@700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+
+  <noscript>
+    <style>
+      .stage__loader,
+      .stage #scene { display: none !important; }
+      .stage__fallback { opacity: 1 !important; visibility: visible !important; }
+    </style>
+  </noscript>
+</head>
+<body>
+
+  <main class="showcase">
+
+    <!-- Ambient showroom atmosphere -->
+    <div class="ambient" aria-hidden="true">
+      <div class="ambient__cool"></div>
+      <div class="ambient__glow"></div>
+      <div class="ambient__beam"></div>
+      <div class="ambient__grid"></div>
+      <div class="ambient__vignette"></div>
+    </div>
+
+    <!-- The only words on the page -->
+    <h1 class="headline" aria-label="Coming Soon">
+      <span class="headline__word">Coming</span>
+      <span class="headline__word headline__word--gold">Soon</span>
+    </h1>
+
+    <!-- Full-viewport 3D showroom -->
+    <div class="stage" id="stage">
+      <canvas id="scene" role="img" aria-label="A 3D luxury sedan on an illuminated turntable. Drag horizontally to rotate the car."></canvas>
+
+      <!-- Graceful fallback when WebGL is unavailable or JavaScript is off -->
+      <div class="stage__fallback" aria-hidden="true">
+        <div class="fallback-art">
+          <div class="fallback-emblem">
+            <svg viewBox="0 0 48 48">
+              <defs>
+                <linearGradient id="fallbackGold" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0" stop-color="#f8e4b6"/>
+                  <stop offset=".45" stop-color="#d9a955"/>
+                  <stop offset="1" stop-color="#9a6827"/>
+                </linearGradient>
+              </defs>
+              <rect x="9.5" y="9.5" width="29" height="29" rx="6.5" transform="rotate(45 24 24)" fill="rgba(218,174,94,.06)" stroke="url(#fallbackGold)" stroke-width="1.6"/>
+              <path d="M15.5 18.5 24 34l8.5-15.5" fill="none" stroke="url(#fallbackGold)" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+              <circle cx="24" cy="11.5" r="1.5" fill="#f4d69a"/>
+            </svg>
+          </div>
+        </div>
+      </div>
+
+      <div class="stage__loader" aria-hidden="true"></div>
+    </div>
+
+  </main>
+
+  <script src="vendor/three.min.js" defer></script>
+  <script src="scene.js" defer></script>
+</body>
+</html>
